@@ -12,4 +12,3 @@ This repository contains no code yet. Nothing described here is implemented.
 - [ ] Define the scope: which Bitcoin and Stacks applications and learning topics to cover
 - [ ] Design the AI companion experience
 - [ ] Build a first prototype
-EOF
